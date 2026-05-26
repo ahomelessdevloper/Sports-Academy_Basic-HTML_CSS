@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajababu Physical Training Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <img src="css/assets/logo.png" alt="Rajababu PTC logo" class="nav-logo-img">
+    Rajababu <span>PTC</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#programs">Programs</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#achievements" onclick="closeMenu()">Achievements</a>
+  <a href="#programs" onclick="closeMenu()">Programs</a>
+  <a href="#gallery" onclick="closeMenu()">Gallery</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-camo"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Est. 2005 · SAMASTIPUR, bihar</div>
+    <p class="hero-tagline">Train Hard. Fight Easy. Win Always.</p>
+    <h1>Rajababu<br><span class="line-accent">Physical Training</span><br>Center</h1>
+    <p class="hero-sub">Where discipline forges destiny. We build soldiers, police officers, and champions — not just aspirants. Your selection begins here.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Join Now</a>
+      <a href="#contact" class="btn-outline">Contact Us</a>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="hero-stat-num">350+</span>
+      <span class="hero-stat-label">Army Selections</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">7+</span>
+      <span class="hero-stat-label">Years Experience</span>
+    </div>
+    <div class="hero-stat">
+      <span class="hero-stat-num">3000+</span>
+      <span class="hero-stat-label">Students Trained</span>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-img-wrap fade-in">
+      <div class="about-img-placeholder">
+        <img src="css/assets/SIR.jpeg" alt="Coach Rajababu" class="about-trainer-photo">
+      </div>
+      <div class="img-accent"></div>
+    </div>
+    <div class="about-content fade-in">
+      <div class="section-label">About the Trainer</div>
+      <h2>The <span class="accent">Man</span> Behind the Mission</h2>
+      <div class="divider"></div>
+      <p>Coach Rajababu is a nationally recognized physical training expert with over 18 years of dedicated experience in preparing youth for India's most demanding government selection processes — Army, Police, SSC GD, and paramilitary forces.</p>
+      <p>His training methodology combines military-grade conditioning, psychological toughness, and academic preparation to produce complete candidates — not just physically fit bodies.</p>
+      <div class="mission-box">
+        "My mission is simple: every student who walks in here walks out selected. We don't train to participate — we train to WIN."
+      </div>
+      <div class="achievements-list">
+        <div class="achievement-item">Ex-Army Physical Training Instructor (PTI) — 7 years of service</div>
+        <div class="achievement-item">Trained over 2000 candidates across 7+ years</div>
+        
+        <div class="achievement-item">500+ selections to date</div>
+        <div class="achievement-item">Recognized by District Administration for outstanding contribution</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="section-label">Our Record</div>
+  <h2>Proven <span class="accent">Results</span></h2>
+  <div class="divider"></div>
+  <p style="color:var(--muted); max-width: 600px;">Numbers don't lie. Our track record speaks for itself across all major government selection examinations.</p>
+  <div class="achievements-grid fade-in">
+    <div class="achievement-card">
+      <div class="card-icon">🪖</div>
+      <span class="card-number">500+</span>
+      <span class="card-title">Army Selections</span>
+    </div>
+    <div class="achievement-card">
+      <div class="card-icon">🛡️</div>
+      <span class="card-number">320+</span>
+      <span class="card-title">Police Selections</span>
+    </div>
+    <div class="achievement-card">
+      <div class="card-icon">⭐</div>
+      <span class="card-number">280+</span>
+      <span class="card-title">SSC GD Selections</span>
+    </div>
+    <div class="achievement-card">
+      <div class="card-icon">🏆</div>
+      <span class="card-number">150+</span>
+      <span class="card-title">Other Govt. Jobs</span>
+    </div>
+    <div class="achievement-card">
+      <div class="card-icon">🎖️</div>
+      <span class="card-number">7+</span>
+      <span class="card-title">Years of Training</span>
+    </div>
+    <div class="achievement-card">
+      <div class="card-icon">🏅</div>
+      <span class="card-number">2000+</span>
+      <span class="card-title">Students Trained</span>
+    </div>
+    <div class="achievement-card">
+      <div class="card-icon">🔥</div>
+      <span class="card-number">100%</span>
+      <span class="card-title">Selection Rate</span>
+    </div>
+    <div class="achievement-card">
+      <div class="card-icon">🎯</div>
+      <span class="card-number">100+</span>
+      <span class="card-title">Exellent Toppers</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section id="programs">
+  <div class="section-label">Training Programs</div>
+  <h2>What We <span class="accent">Offer</span></h2>
+  <div class="divider"></div>
+  <p style="color:var(--muted); max-width: 600px;">Purpose-built programs designed around actual selection criteria for each force. No generic fitness — precision training for guaranteed results.</p>
+  <div class="programs-grid fade-in">
+    <div class="program-card">
+      <div class="program-num">01</div>
+      <span class="program-icon">⚔️</span>
+      <div class="program-title">Army Physical Training</div>
+      <p class="program-desc">Comprehensive physical conditioning aligned with Indian Army selection benchmarks — running, beams, balance, and physical measurement preparation.</p>
+      <div class="program-tags">
+        <span class="tag">1600m Run</span>
+        <span class="tag">Pull-ups</span>
+        <span class="tag">9-Feet Ditch</span>
+        <span class="tag">ZigZag</span>
+      </div>
+    </div>
+    <div class="program-card">
+      <div class="program-num">02</div>
+      <span class="program-icon">🛡️</span>
+      <div class="program-title">Police Physical Training</div>
+      <p class="program-desc">Tailored conditioning for Bihar Police and other state police selection physicals. Build the speed, strength, and endurance demanded by the PFT.</p>
+      <div class="program-tags">
+        <span class="tag">1 Mile Run</span>
+        <span class="tag">Long Jump</span>
+        <span class="tag">High Jump</span>
+        <span class="tag">Shot Put</span>
+      </div>
+    </div>
+    <div class="program-card">
+      <div class="program-num">03</div>
+      <span class="program-icon">🏃</span>
+      <div class="program-title">Running & Endurance</div>
+      <p class="program-desc">Progressive interval training, stamina building, and race-specific pacing strategies. We take average runners and build record-breaking times.</p>
+      <div class="program-tags">
+        <span class="tag">Interval Runs</span>
+        <span class="tag">Tempo Runs</span>
+        <span class="tag">Sprint Drills</span>
+        <span class="tag">Fartlek</span>
+      </div>
+    </div>
+    <div class="program-card">
+      <div class="program-num">04</div>
+      <span class="program-icon">📋</span>
+      <div class="program-title">Diet + Physical Combo</div>
+      <p class="program-desc">Complete selection package — physical training plus written exam guidance for GK, Math, and Reasoning. Address the whole soldier, inside and out.</p>
+      <div class="program-tags">
+        <span class="tag">Weight Management</span>
+        <span class="tag">Healthy Eating</span>
+        <span class="tag">Diet Planning</span>
+        <span class="tag">Nutrition Counseling</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-label">Photo Gallery</div>
+  <h2>From the <span class="accent">Ground</span></h2>
+  <div class="divider"></div>
+  <p style="color:var(--muted); max-width: 600px;">Real students. Real results. Real moments of triumph at Rajababu Physical Training Center.</p>
+  <div class="gallery-grid fade-in">
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.48.jpeg', 'Training Session 1')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.48.jpeg" alt="Training Session 1">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.49.jpeg', 'Training Session 2')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.49.jpeg" alt="Training Session 2">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.50.jpeg', 'Training Session 3')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.50.jpeg" alt="Training Session 3">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.51.jpeg', 'Training Session 4')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.51.jpeg" alt="Training Session 4">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.51 (1).jpeg', 'Training Session 5')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.51 (1).jpeg" alt="Training Session 5">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.52.jpeg', 'Training Session 6')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.52.jpeg" alt="Training Session 6">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.52 (1).jpeg', 'Training Session 7')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.52 (1).jpeg" alt="Training Session 7">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.52 (2).jpeg', 'Training Session 8')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.52 (2).jpeg" alt="Training Session 8">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+    <div class="gallery-item" onclick="openLightbox('css/assets/WhatsApp Image 2026-03-10 at 20.53.53.jpeg', 'Training Session 9')">
+      <img src="css/assets/WhatsApp Image 2026-03-10 at 20.53.53.jpeg" alt="Training Session 9">
+      <div class="gallery-overlay"><span>View Photo</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-content" id="lightboxContent" onclick="event.stopPropagation()">
+    <img id="lightboxImage" src="" alt="Gallery photo">
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
+  <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+</div>
+
+<!-- SOCIAL -->
+<section id="social">
+  <div class="section-label">Follow Us</div>
+  <h2>Stay <span class="accent">Connected</span></h2>
+  <div class="divider" style="margin: 0 auto 1rem;"></div>
+  <p style="color:var(--muted);">Follow our journey, watch training videos, and join our community.</p>
+  <div class="social-links">
+    <a href="https://instagram.com/rajababurunner01" target="_blank" class="social-card">
+      <span class="social-icon">📸</span>
+      <strong>Instagram</strong>
+      <span class="social-name">@rajababurunner01</span>
+    </a>
+    <a href="http://www.youtube.com/@rajababuphysicaltrainingcenter" target="_blank" class="social-card">
+      <span class="social-icon">▶️</span>
+      <strong>YouTube</strong>
+      <span class="social-name">Rajababu PTC</span>
+    </a>
+    <a href="https://wa.me/917563095178" target="_blank" class="social-card">
+      <span class="social-icon">💬</span>
+      <strong>WhatsApp</strong>
+      <span class="social-name">Chat With Us</span>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">Get In Touch</div>
+  <h2>Join the <span class="accent">Academy</span></h2>
+  <div class="divider"></div>
+  <div class="contact-grid">
+    <a href="https://wa.me/917563095178" target="_blank" class="whatsapp-cta fade-in">
+      <div class="whatsapp-cta-inner">
+        <span class="whatsapp-cta-icon">💬</span>
+        <div>
+          <h3>Chat with us on WhatsApp</h3>
+          <p>Tap to send a message instantly. We’ll respond as soon as possible.</p>
+          <p class="whatsapp-number">+91 75630 95178</p>
+        </div>
+      </div>
+    </a>
+
+    <div class="contact-info fade-in">
+      <h3>Academy Details</h3>
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div class="info-text">
+          <strong>Address</strong>
+          Rajababu Physical Training Center,<br>
+          Patel Maidan, Samastipur,<br>
+          Bihar - 848101, India
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">⏰</div>
+        <div class="info-text">
+          <strong>Training Hours</strong>
+          Morning: 5:00 AM – 9:00 AM<br>
+          Evening: 4:00 PM – 7:00 PM
+        </div>
+      </div>
+      <div class="map-embed">
+        <iframe
+          src="https://maps.google.com/maps?q=Patel%20Maidan%2C%20Samastipur%2C%20Bihar%20848101&z=16&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">Rajababu <span>PTC</span></div>
+      <p>Forging discipline, strength, and success since 2005. Bihar's most trusted physical training academy for government job selection.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com/rajababurunner01" target="_blank" title="Instagram">📸</a>
+        <a href="http://www.youtube.com/@rajababuphysicaltrainingcenter" target="_blank" title="YouTube">▶️</a>
+        <a href="https://wa.me/917563095178" target="_blank" title="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-heading">Quick Links</div>
+      <ul class="footer-links">
+        <li><a href="#about">About Trainer</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Programs</div>
+      <ul class="footer-links">
+        <li><a href="#programs">Army Physical Training</a></li>
+        <li><a href="#programs">Police Physical Training</a></li>
+        <li><a href="#programs">Running & Endurance</a></li>
+        <li><a href="#programs">Written + Physical Combo</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-heading">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:+917563095178">+91 75630 95178</a></li>
+        <li><a href="#"></a>Samastipur,Bihar</a></li>
+        <li><a href="#">6:00 AM – 9:00 AM</a></li>
+        <li><a href="#">4:00 PM – 7:00 PM</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 Rajababu Physical Training Center. All Rights Reserved.</span>
+    <span class="stars">★ ★ ★</span>
+   
+    <span>Discipline · Dedication · Determination · developed by AJEY </span>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOATING -->
+<a href="https://wa.me/917563095178" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<script>
+  // Navbar scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+
+  function closeMenu() {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+
+  // Intersection observer for animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Lightbox
+  function openLightbox(src, caption = '') {
+    const lightbox = document.getElementById('lightbox');
+    const img = document.getElementById('lightboxImage');
+    const captionEl = document.getElementById('lightboxCaption');
+
+    img.src = src;
+    img.alt = caption || 'Gallery photo';
+    captionEl.textContent = caption;
+
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
+  // Counter animation
+  function animateCounters() {
+    document.querySelectorAll('.card-number').forEach(el => {
+      const target = parseInt(el.textContent.replace(/[^0-9]/g, ''));
+      const suffix = el.textContent.replace(/[0-9]/g, '');
+      let current = 0;
+      const step = Math.ceil(target / 60);
+      const timer = setInterval(() => {
+        current = Math.min(current + step, target);
+        el.textContent = current + suffix;
+        if (current >= target) clearInterval(timer);
+      }, 30);
+    });
+  }
+
+  const achievementObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        animateCounters();
+        achievementObserver.disconnect();
+      }
+    });
+  }, { threshold: 0.3 });
+
+  const achievementsSection = document.getElementById('achievements');
+  if (achievementsSection) achievementObserver.observe(achievementsSection);
+
+  // Form submit
+  function handleSubmit(e) {
+    e.preventDefault();
+
+    // Open WhatsApp when user clicks "Send Message"
+    window.location.href = 'https://wa.me/917563095178';
+
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = '✓ MESSAGE SENT';
+    btn.style.background = 'var(--olive)';
+    btn.style.color = 'var(--white)';
+    btn.style.borderColor = 'var(--olive)';
+    setTimeout(() => {
+      btn.textContent = 'SEND MESSAGE';
+      btn.style.background = '';
+      btn.style.color = '';
+      btn.style.borderColor = '';
+      e.target.reset();
+    }, 3000);
+  }
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
